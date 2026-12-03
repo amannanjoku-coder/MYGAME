@@ -27,7 +27,7 @@ public class MgWorld {
 		Item drink = new Item("Drink");
 		Item food = new Item("Cafeteria Food");
 		Item lbook = new Item("Library Book");
-		Item mfridge = new Item("Mini Fridge", true);
+		Item fridge = new Item("Fridge", true);
 		
 		Room dormRoom = new Room("Dorm Room");// "Personal Living space on campus.",bookbag);
 		Room library = new Room("Library"); //, "Go study and get work done.", keycard);
@@ -41,7 +41,7 @@ public class MgWorld {
 		dormRoom.addExit(cafe, 1);
 		dormRoom.addItem(bookbag);
 		dormRoom.addItem(keycard);
-		dormRoom.addItem(mfridge);
+		dormRoom.addItem(fridge);
 		
 		library.addExit(dormRoom, 0);
 		library.addItem(lbook);
