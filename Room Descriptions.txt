@@ -1,0 +1,61 @@
+Dorm Room
+The common area of your dorm suite holds a sagging couch, a 
+coffee table covered in energy drink cans, and two mismatched 
+armchairs. Photos of friends and family are taped to the walls, 
+along with two of your roommate’s wretched attempts at oil 
+painting. You can’t help but notice that the carpet could use 
+a good vacuuming.
+Doorways lead west to the party, north to the library, and east
+to the cafeteria.
+#
+
+Library
+This is your domain, and has been since you pulled your first
+all-nighter here freshman year. Long wooden tables sit beneath 
+green-shaded lamps, and tall shelves of textbooks and dusty 
+journals line the walls. A study carrel in the far corner is 
+plastered with sticky notes, and a pile of overdue books, slowly 
+but surely attaining sentience, occupies the checkout desk.
+A narrow staircase leads up to the classroom. You can return 
+south to the dorm room.
+#
+
+Club Meeting
+This is where you get your daily dose of school spirit. The 
+student union room was recently remodeled with new furniture 
+and a projector, and it’s big enough for the whole club to sit 
+in a circle and have a real conversation. A table by the door 
+holds a sign-up sheet and a tray of slightly stale donuts.
+There are doorways leading south to the cafeteria and west to 
+the dorm room.
+#
+
+Classroom
+A lecture room at the top of the building, filled with rows of 
+worn desks and a chalkboard still covered in equations you’ve 
+never seen before. To your right, a shelf holds old science models
+and teaching props you haven’t touched in years. To your left, a 
+stack of graded exams sits on the professor’s desk, just waiting 
+to be handed back.
+The only way in and out of the classroom is the staircase down to 
+the library.
+#
+
+Cafeteria
+Long tables fill the room, along with trays, napkin dispensers,
+and a line of steaming food stations. A vending machine hums 
+in the corner, and a wall of bulletin boards advertises clubs 
+and events you keep meaning to attend. The smell of pizza and 
+overcooked vegetables hangs in the air, and clearly you haven’t 
+been eating your greens lately.
+The entrance to the cafeteria is from the club meeting room.
+#
+
+Party
+This is where you spend your night. Music thumps from the speakers,
+and the room is packed with people laughing, dancing, and balancing
+red cups. Someone has strung up colored lights, and the snack table
+is already half empty. You wander in after grabbing a drink, and look
+around to see who’s here.
+The party is west of the dorm room.
+#
