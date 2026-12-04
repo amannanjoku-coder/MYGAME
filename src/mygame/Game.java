@@ -20,7 +20,7 @@ public class Game {
     	currentRoom = MgWorld.buildWorld();
         runGame();
     }
-    
+   
     public static void loadDescription(String filename) {
     	try {
     		Scanner scanner = new Scanner(new File(filename));
